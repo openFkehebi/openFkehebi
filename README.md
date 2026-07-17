@@ -3,7 +3,12 @@
 
 <p align="center">My name is Yusuf HEKİM and I graduated from Sakarya University Computer Engineering Department in 2020 as the 2nd.
   
-I worked as a junior developer at Teknoliva Informatics Company in Teknokent for 5 months in my senior year.Right after school, I worked at Işık Wood Company for 9 months as a network manager. I want to be a fullstack web developer and working on it. You can contact with me anytime you want.
+I worked as a junior developer at Teknoliva Informatics Company in Teknokent for 5 months in my senior year.Right after school, 
+
+I worked at Işık Wood Company for 9 months as a network manager. I want to be a fullstack web developer and working on it. 
+
+You can contact with me anytime you want.
+
 I'd be happy to meet new developers and expand my network.</p>
 <hr>
 <p align="center">
